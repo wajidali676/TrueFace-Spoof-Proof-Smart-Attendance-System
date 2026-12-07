@@ -79,3 +79,7 @@ Optional **challenge mode** (`LIVENESS_MODE = "challenge"`): after the passive c
 - **How does the system stop a phone photo or video?** A passive anti-spoofing CNN (MiniFASNet) checks whether the face is real, plus DIP checks for a device border (Canny + contours) and screen texture (FFT moiré). An optional random head-turn challenge adds protection against recorded videos.
 - **What about students wearing a mask or niqab?** Face recognition needs the face to be visible, so the teacher marks them with the touch-based Manual Attendance panel (teacher login required, so students cannot mark themselves).
 - **Limitations?** No anti-spoofing method is 100% secure. A high-quality screen held very close (so its border is not visible) may sometimes pass the passive check, and poor lighting can make the CNN reject a real person. Challenge mode, FFT calibration and threshold tuning reduce these risks. Future work: a CNN anti-spoofing model, depth/IR cameras, and storing a hashed password instead of plain text.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
